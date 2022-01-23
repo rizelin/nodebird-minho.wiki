@@ -6,25 +6,42 @@ NPM 6.14.15
 
 {
   "name": "vue-nodebird-front",
+
   "version": "1.0.0",
+
   "description": "",
+
   "main": "index.js",
+
   "scripts": {
     "dev": "nuxt",
+
     "lint": "eslint **/*"
+
   },
   "author": "",
+
   "license": "ISC",
+
   "dependencies": {
+
     "@nuxtjs/axios": "^5.13.6",
+
     "@nuxtjs/vuetify": "^1.12.3",
+
     "axios": "^0.24.0",
+
     "nuxt": "^2.15.8",
+
     "vue": "^2.6.14",
+
     "vuetify": "^2.6.2"
   },
+
   "devDependencies": {
     "eslint": "^8.6.0",
+
     "eslint-plugin-vue": "^8.2.0"
+
   }
 }
